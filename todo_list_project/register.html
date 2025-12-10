@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kayıt Ol</title>
+    <link rel="stylesheet" href="register.css" />
+</head>
+<body>
+    <div id="register-container">
+        <div id="header">
+            <h1>Kaydol</h1>
+        </div>
+        <input type="text" id="name-input" required placeholder="Adınız...">
+        <input type="text" id="surname-input" required placeholder="Soyadınız...">
+        <input type="text" id="username-input" required placeholder="Kullanıcı Adınız...">
+        <input type="email" id="email-input" required placeholder="E-mailiniz...">
+        <input type="password" id="password-input" placeholder="Şifreniz..." required>
+        <label>Cinsiyet:</label>
+        <div class="gender">
+            <label>
+                <input type="radio" name="gender" value="Kadın" required>Kadın
+            </label>
+            <label>
+                <input type="radio" name="gender" value="Erkek" required>Erkek
+            </label>
+            <label>
+                <input type="radio" name="gender" value="Belirtmek İstemiyorum" required>Belirtmek İstemiyorum
+            </label>
+            </div>
+            <button id="input-button" onclick="register()">Kayıt Ol</button>
+            </div>
+        <script>
+            function register() {
+                const name = document.getElementById("name-input").value;
+                const surname = document.getElementById("surname-input").value;
+                const username = document.getElementById("username-input").value;
+                const email = document.getElementById("email-input").value;
+                const password = document.getElementById("password-input").value;
+                const gender = document.querySelector('input[name="gender"]:checked');
+                    if(name === "" || surname === "" || username === "" || email === "" ||
+                        password === "" || !gender)
+                    {
+                        alert("Lütfen Tüm Alanları Doldurun!");
+                        return;
+                    }
+                    localStorage.setItem("name", name);
+                    localStorage.setItem("surname", surname);
+                    localStorage.setItem("username", username);
+                    localStorage.setItem("email", email);
+                    localStorage.setItem("password", password);
+                    localStorage.setItem("gender", gender.value);
+                window.location.href = "index.html";
+            }
+        </script>
+        <div class="login-link">
+        Zaten Bir Hesabın Var Mı?
+        <a href="login_register.html">Giriş Yap</a>
+    </div>
+</body>
+</html>

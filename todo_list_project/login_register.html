@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="login.css" />
+</head>
+<body>
+    <div id="login-container">
+        <div id="header">
+            <h1>Giriş Yap</h1>
+        </div>
+        <input type="email" id="email-input" required placeholder="E-postanız...">
+        <input type="password" id="password-input"  required placeholder="Şifreniz...">
+        <button id="input-button" onclick="login()">Giriş Yap</button>
+        </div>
+        <script>
+            function login(){
+                let email = document.getElementById("email-input").value;
+                let password = document.getElementById("password-input").value;
+
+                  if(email === "" || password === ""){
+                alert("Lütfen Tüm Alanları Doldurunuz!");
+                return;
+                  }
+                  window.location.href = "index.html";
+                           }
+        </script>
+    <div class="register-link">
+        Henüz Kayıt Olmadın Mı?
+        <a href="register.html">Kaydol</a>
+    </div>
+</body>
+</html>

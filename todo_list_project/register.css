@@ -1,0 +1,104 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #b0b0b0; 
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; 
+}
+
+#register-container {
+    background-color: #2c2c2c;
+    padding: 30px;
+    border-radius: 15px;
+    width: 400px; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    text-align: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 12px; 
+}
+
+#header h1 {
+    margin: 0;
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+
+input[type="text"], 
+input[type="email"], 
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    box-sizing: border-box;
+    font-size: 14px;
+    outline: none;
+    background-color: #fff;
+}
+
+#register-container > label {
+    text-align: left;
+    font-size: 14px;
+    color: #ddd;
+    margin-left: 5px;
+    margin-bottom: -5px; 
+}
+
+.gender {
+    display: flex;
+    justify-content: space-between; 
+    background-color: #3e3e3e; 
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.gender label {
+    font-size: 13px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px; 
+    color: white;
+}
+
+#input-button {
+    background-color: #0066ff; 
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    width: 100%;
+    margin-top: 5px;
+    transition: background-color 0.3s;
+}
+
+#input-button:hover {
+    background-color: #0052cc;
+}
+
+.login-link {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #ccc;
+    border-top: 1px solid #444;
+    padding-top: 10px;
+}
+
+a {
+    color: #4da6ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
